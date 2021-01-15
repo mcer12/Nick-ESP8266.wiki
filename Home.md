@@ -1,1 +1,1 @@
-Welcome to the Nick-ESP8266 wiki!
+Welcome to the Nick-ESP8266 wiki! See menu to the right.
